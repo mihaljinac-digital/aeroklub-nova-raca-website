@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# 3D medjurezultati
+/3d/out/
+/artefakt/dist/
+/objava/dist/
+/objava/dist-ftp/

@@ -11,24 +11,6 @@ export default {
     "./src/widgets/**/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/shared/**/*.{js,ts,jsx,tsx,mdx}",
   ],
-  theme: {
-    extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
-        "dark-blue": "#0d2438",
-        "light-blue": "#88b9e1",
-        "background-blue": "#e5edf4"
-      },
-      backgroundImage: {
-        'hero-desktop': "url('/aeroklub-nova-raca-website/images/hero.svg')",
-        'hero-mobile': "url('/aeroklub-nova-raca-website/images/hero-mobile.svg')"
-      },
-      fontFamily: {
-        inter: ["Inter", "sans-serif"],
-        alexandria: ["Alexsandria", "sans-serif"]
-      },
-    },
-  },
+  theme: { extend: {} },
   plugins: [],
 } satisfies Config;

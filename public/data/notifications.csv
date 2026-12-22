@@ -1,4 +1,7 @@
-id,title,message,date
-1,OTVARANJE ZRAČNOG PRISTANIŠTA,Aeroklub Nova Rača uskoro ce postati operator površine za uzlijetanje i slijetanje Nova Rača. Trenutno radimo na izhođenju dokumentacije za korištenje površine za uzlijetanje i slijetanje.,2025-01-01
-2,OTVARANJE ZRAČNOG PRISTANIŠTA,Aeroklub Nova Rača uskoro ce postati operator površine za uzlijetanje i slijetanje Nova Rača. Trenutno radimo na izhođenju dokumentacije za korištenje površine za uzlijetanje i slijetanje.,2025-02-02
-3,OTVARANJE ZRAČNOG PRISTANIŠTA,Aeroklub Nova Rača uskoro ce postati operator površine za uzlijetanje i slijetanje Nova Rača. Trenutno radimo na izhođenju dokumentacije za korištenje površine za uzlijetanje i slijetanje.,2025-02-03
+id,title,message,date,image
+1,Prelet iznad Osijeka,"Listopadski let odveo nas je do Osijeka i natrag, s pogledom na stadion iz zraka.",2026-10-03,
+2,Jeseni na Bilogori,"Naša Sierra i paraglajder preletjeli su 9. Jeseni na Bilogori.",2026-09-27,
+3,Iznad sajma pa kući,"Krug iznad sajma, a zatim slijetanje na matični aerodrom.",2026-09-13,sajam-iz-zraka
+4,Dvadesetak biciklista na pisti,"Planirali smo malo letjeti, a onda je naletjela biciklistička ekipa. Vrata su otvorena i onima na dva kotača.",2026-08-30,biciklisti
+5,Prvo službeno slijetanje,"Na pistu 05/23 sletio je prvi službeni posjetitelj nakon otvaranja.",2025-09-17,
+6,Pista je službeno otvorena,"Nakon godina mirovanja Nova Rača ponovno ima uređenu površinu za uzlijetanje i slijetanje.",2025-09-08,prag-05

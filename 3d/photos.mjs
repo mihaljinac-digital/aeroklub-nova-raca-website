@@ -1,0 +1,4 @@
+import sharp from 'sharp'
+const D='../aeroklub-materijali/facebook/ankr_',O='public/photos/'
+const m={'n670ml-zalazak':'10223815686000692','zora-iz-zraka':'10227951027581647','zalazak-iz-zraka':'10227951028021658','magla-iz-zraka':'10227951035461844','valjak':'10228862729733631','novi-asfalt':'10228862730413648','strelica':'10228931166724513','prag-05':'10228931167564534','bojanje-praga':'10228931168324553','sredisnja-crta':'10228931169004570','oznaka-23':'10228931169244576','sierra-uz-pistu':'10234712749900479','biciklisti':'10235043181281057','sierra-straga':'10235043182041076','sajam-iz-zraka':'10235199684873549','sierra-na-pisti':'10235199685553566'}
+await Promise.all(Object.entries(m).map(async([n,i])=>{const r=await sharp(D+i+'.jpg').rotate().resize({width:1800,height:1800,fit:'inside',withoutEnlargement:true}).webp({quality:80}).toFile(O+n+'.webp');console.log(n,r.width,r.height,r.size)}))

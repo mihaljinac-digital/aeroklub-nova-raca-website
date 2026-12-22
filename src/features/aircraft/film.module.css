@@ -1,0 +1,34 @@
+.root { position: relative; background: var(--bg); color: var(--ink); }
+.root[data-tone="light"] { --fg: var(--on-dark); } .root[data-tone="dark"] { --fg: var(--on-light); }
+.skip { position: fixed; left: 1rem; top: -4rem; z-index: 60; background: var(--ink); color: var(--bg); padding: .7rem 1rem; } .skip:focus { top: 1rem; }
+.stage { position: fixed; inset: 0; height: 100lvh; overflow: hidden; z-index: 0; background: var(--stage); }
+.stage canvas { opacity: 0; transition: opacity .9s; } .stage[data-ready] canvas { opacity: 1; }
+.poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% 50%; }
+.first { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.overlay { position: fixed; inset: 0; z-index: 2; pointer-events: none; color: var(--fg); transition: color .35s; }
+.film { height: 1150vh; }
+.content { position: relative; z-index: 3; background: var(--bg); }
+.finale { position: relative; height: 330vh; z-index: 3; pointer-events: none; } .finale a { pointer-events: auto; } .finaleIn { position: sticky; top: 0; height: 100vh; height: 100svh; }
+.hero { position: absolute; inset: 0; }
+.quick { position: absolute; pointer-events: auto; display: flex; flex-wrap: wrap; }
+.quick button { min-height: 40px; cursor: pointer; }
+.chapter { position: absolute; transform: translateY(calc((1 - var(--in, 0)) * 28px)); }
+.root[data-tone="light"] .chapter { text-shadow: 0 1px 26px rgb(8 10 16 / .5); }
+.callout { position: absolute; left: 0; top: 0; width: 0; height: 0; opacity: 0; visibility: hidden; color: var(--fg); pointer-events: none; }
+.callout i { position: absolute; width: 9px; height: 9px; margin: -4.5px; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 5px color-mix(in srgb, currentColor 25%, transparent); }
+.callout span { position: absolute; left: 34px; bottom: 26px; white-space: nowrap; font-size: .92rem; line-height: 1.3; font-weight: 600; padding: 3px 9px; background: var(--card); color: var(--card-ink); }
+.callout::after { content: ""; position: absolute; left: 0; bottom: 0; width: 43px; height: 1px; background: currentColor; transform-origin: 0 100%; transform: rotate(-37.4deg); }
+.callout[data-dir="dr"]::after { transform: rotate(37.4deg); } .callout[data-dir="dr"] span { bottom: auto; top: 26px; }
+.callout[data-dir="ul"]::after { transform: rotate(-142.6deg); } .callout[data-dir="ul"] span { left: auto; right: 34px; }
+.callout[data-dir="dl"]::after { transform: rotate(142.6deg); } .callout[data-dir="dl"] span { left: auto; right: 34px; bottom: auto; top: 26px; }
+.callout[data-hot] { color: var(--accent); }
+.card { position: absolute; right: clamp(1rem, 3vw, 3rem); bottom: 3rem; width: min(330px, calc(100vw - 2rem)); padding: 1.1rem 1.25rem 1.2rem; background: var(--card); color: var(--card-ink); opacity: 0; transform: translateY(10px); transition: opacity .25s, transform .25s; }
+.card[data-open] { opacity: 1; transform: none; } .card strong { font-size: 1.15rem; display: block; margin-bottom: .3rem; } .card p { line-height: 1.45; font-size: 1rem; }
+.card:empty { visibility: hidden; }
+.bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; } .bar span { display: block; height: 100%; background: var(--accent); transform: scaleX(0); transform-origin: 0 0; }
+.root[data-mode="static"] .film { height: 100vh; } .root[data-mode="static"] .finale { height: 100vh; }
+.root[data-mode="static"] .overlay { position: absolute; height: 100vh; bottom: auto; } .root[data-mode="static"] .bar { display: none; }
+@media (max-width: 760px) {
+  .film { height: 950vh; } .callout span { font-size: .8rem; }
+  .card { right: 1rem; bottom: 1.25rem; } .card[data-hero] { bottom: 5.5rem; }
+}

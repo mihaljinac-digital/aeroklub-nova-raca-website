@@ -1,11 +1,9 @@
-export interface Notification {
-    id: string;
-    title: string;
-    message: string;
-    date: Date;
+export interface NewsItem {
+  id: string;
+  title: string;
+  message: string;
+  /** ISO datum, npr. 2026-10-03 */
+  date: string;
+  /** Naziv slike iz public/photos bez nastavka, ili prazno */
+  image: string;
 }
-
-export interface SerializableNotification extends Omit<Notification, "date"> {
-    date: string;
-}
-  
